@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Taha Eldify, Data Analyst and Computer Science Student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b33"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#bc8cff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .star { animation: twinkle 3s ease-in-out infinite; }
+    .late { animation-delay: 1.5s; }
+    @keyframes twinkle { 50% { opacity: 0.2; } }
+  </style>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <circle cx="1060" cy="80" r="36" fill="#e6edf3"/>
+  <circle cx="1077" cy="68" r="32" fill="#13192b"/>
+  <g fill="#e6edf3">
+    <circle class="star" cx="90" cy="55" r="2"/>
+    <circle class="star late" cx="260" cy="260" r="1.5"/>
+    <circle class="star" cx="380" cy="40" r="1.5"/>
+    <circle class="star late" cx="800" cy="45" r="2"/>
+    <circle class="star" cx="920" cy="240" r="1.5"/>
+    <circle class="star late" cx="1130" cy="180" r="2"/>
+    <circle class="star" cx="150" cy="190" r="1"/>
+    <circle class="star late" cx="970" cy="35" r="1"/>
+  </g>
+  <g fill="#58a6ff" opacity="0.35">
+    <rect x="70" y="235" width="18" height="30" rx="3"/>
+    <rect x="96" y="215" width="18" height="50" rx="3"/>
+    <rect x="122" y="225" width="18" height="40" rx="3"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="140" font-size="64" font-weight="700" fill="#e6edf3">Taha Eldify</text>
+    <rect x="450" y="168" width="300" height="4" rx="2" fill="url(#line)"/>
+    <text x="600" y="218" font-size="26" fill="#8b949e">Data Analyst | Computer Science Student</text>
+  </g>
+</svg>
