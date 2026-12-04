@@ -56,5 +56,5 @@ Computer Science student at **Zagazig University** focused on **data analysis an
 <p align="center">
   <a href="https://linkedin.com/in/taha-eldify"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48"></a>
   &nbsp;
-  <a href="mailto:eldifytaha@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" height="48"></a>
+  <a href="mailto:tahasocialwork@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" height="48"></a>
 </p>
