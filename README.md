@@ -58,3 +58,16 @@ Computer Science student at **Zagazig University** focused on **data analysis an
   &nbsp;
   <a href="mailto:tahasocialwork@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" height="48"></a>
 </p>
+
+### 🧹 Layoffs Data Cleaning · MySQL
+
+<p align="center">
+  <a href="https://github.com/tahaeldify/mysql-data-cleaning">
+    <img src="mysql-cleaning.svg" alt="MySQL data cleaning project" width="100%">
+  </a>
+</p>
+
+- Cleaned **2,361 rows** of layoffs data into **1,995** analysis-ready rows.
+- Used window functions, a self join and date type conversion.
+- 🔗 [View the SQL code](https://github.com/tahaeldify/mysql-data-cleaning)
+
