@@ -5,6 +5,7 @@
 ## 👋 About Me
 
 Computer Science student at **Zagazig University** focused on **data analysis and databases**. Former member of the **ICPC Zagazig** community, where I practiced competitive programming.
+
 🎯 Looking for a **Data Analyst internship or entry-level role**.
 
 ## 🚀 Featured Projects
